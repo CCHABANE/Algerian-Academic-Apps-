@@ -8,11 +8,11 @@ Built with **Material Design 3** components, the app eliminates the need for a "
 
 ##  Features
 
-- ** Real-Time Calculation (`TextWatcher`):** Automatically recalculates both the **semester GPA** and **total earned credits** instantaneously on every keystroke.
+- **Real-Time Calculation (`TextWatcher`):** Automatically recalculates both the **semester GPA** and **total earned credits** instantaneously on every keystroke.
 - ** Automatic Grade Validation (0–20):** Validates input in real time; any grade entered above **20** is automatically cleared to prevent calculation mistakes.
-- ** Full LMD Curriculum Structure:** Supports academic years from **First Year (L1)** through **Master 2 (M2)**, with a **Bottom Sheet** dialog for fast semester selection (e.g., `S1`, `S2`, `S4`).
-- ** Accurate Module Weighting:** Each module card clearly shows its **Coefficient** and **Credit**, displaying only the applicable fields (**Exam**, **TD**, **TP**).
-- ** Clean Material UI:** Minimalist layout using `MaterialCardView`, rounded year icons, and a numeric keyboard optimized for fast data entry.
+- **Full LMD Curriculum Structure:** Supports academic years from **First Year (L1)** through **Master 2 (M2)**, with a **Bottom Sheet** dialog for fast semester selection (e.g., `S1`, `S2`, `S4`).
+- **Accurate Module Weighting:** Each module card clearly shows its **Coefficient** and **Credit**, displaying only the applicable fields (**Exam**, **TD**, **TP**).
+- **Clean Material UI:** Minimalist layout using `MaterialCardView`, rounded year icons, and a numeric keyboard optimized for fast data entry.
 
 ---
 
