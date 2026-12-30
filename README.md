@@ -1,32 +1,44 @@
-# Algerian-Academic-Apps-
+# 🇩🇿 Algerian Academic Apps (BAC & LMD)
 
-🇩🇿 Algerian Academic GPA Calculators (BAC & LMD)
+An open-source collection of dedicated Android applications built for Algerian students to simplify grade and GPA calculations.
 
-An open-source repository featuring two dedicated Android apps built for Algerian students:
-•  University LMD GPA Calculator: Tailored for Computer Science (Informatique) students to compute semester averages, units (UE), and credits.
-• Algerian Baccalaureate (BAC) Calculator: Supports all official streams (Sciences, Math, Tech-Math, Management, Literature, Languages) with dynamic coefficients and exemptions.
+---
 
-Benefits for Students
+## 📂 Apps in this Repository
 
-• Fast & Accurate: Automates official Algerian grading formulas, coefficients, and LMD compensation rules without manual errors.
+### 1. [`CS-GPA/`](./CS-GPA) — University GPA Calculator (CS / LMD Edition)
+A clean, fast Android application for **Computer Science (LMD)** students to calculate semester GPA and earned credits across **L1, L2, L3, M1, and M2**.
 
-• Offline & Ad-Free: Works 100% offline with a clean interface free from trackers or pop-up ads.
+#### ✨ Key Features
+- **⚡ Real-Time Calculation (`TextWatcher`):** Automatically recalculates both **GPA** and **total earned Credits** instantaneously as you type—no "Calculate" button needed.
+- **🛡️ Smart Input Validation:** Built-in validation checks every grade in real time; if a value exceeds **20**, the field is automatically cleared to prevent calculation errors.
+- **📚 Complete LMD Curriculum Support:** Organized by academic year (**First Year L1** through **Master 2 M2**) with a **Bottom Sheet** menu to pick your semester (`S1`–`S6`, etc.).
+- **🧮 Accurate Weighting System:** Displays each module's **Coefficient** and **Credit**, showing only the required input fields (**Exam**, **TD**, **TP**).
+- **🎨 Clean Material UI:** Minimalist design built with `MaterialCardView`, custom rounded icons, and a numeric keyboard optimized for rapid entry.
 
-• Educational Reference: Demonstrates clean separation between calculation logic and Android UI for CS learners.
+#### 🛠️ Tech Stack
+- **Language:** Java
+- **UI & Layout:** XML, Material Components (`MaterialCardView`, `BottomSheetDialog`, `ConstraintLayout`)
+- **Build System:** Gradle (Kotlin DSL)
+- **IDE:** Android Studio
 
-Motivation
+---
 
-This project was inspired by a close friend who urgently needed a GPA calculator during exams and downloaded an APK from an unverified website nearly falling victim to a cyberattack. Seeing students risk their privacy out of necessity motivated me to build a transparent, safe alternative.
+### 2. BAC GPA Calculator *(Coming Soon)*
+A dedicated app for calculating Algerian Baccalaureate (BAC) averages.
 
-Security Note & Why GitHub?
+---
 
-• Stay Safe: Never install apps from unknown or unofficial sources, as unverified APKs can hide malware.
-• Why Not Play Store? Due to bureaucratic and financial hurdles in obtaining international payment cards in Algeria, publishing on Google Play was not feasible. Instead, both projects are 100% free and open-source on GitHub—allowing anyone to safely inspect the code and build the apps themselves.
+## 📱 Screenshots (`CS-GPA`)
 
- How to Run ?(Recommended: Android Studio)
+| Home Screen | Semester Selection | GPA Calculation |
+| :---: | :---: | :---: |
+| <!-- اسحب صورة الشاشة الرئيسية هنا --> | <!-- اسحب صورة اختيار الفصل هنا --> | <!-- اسحب صورة شاشة الحساب هنا --> |
 
-• 1. Clone the repo: git clone https://github.com/CCHABANE/Algerian-Academic-Apps.git
-• 2. Open in Android Studio: Launch Android Studio, **unzip file**, click Open, and select the desired project folder.
-• 3. Sync & Run: Wait for Gradle to sync, connect your Android device (or Emulator), and press Run (▶).
-• (Optional) Download the pre-built APK directly from the Releases tab.
-I made these in June 2026.
+---
+
+## 🚀 Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/CCHABANE/Algerian-Academic-Apps-.git](https://github.com/CCHABANE/Algerian-Academic-Apps-.git)
