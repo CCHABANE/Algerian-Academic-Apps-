@@ -1,4 +1,4 @@
-# Algerian Baccalaureate (BAC) GPA Calculator
+# Algerian Baccalaureate (BAC) GPA Calculator (Kotlin)
 
 A clean, lightweight Android application designed for Algerian high school students to calculate their **Baccalaureate (BAC)** general average quickly and accurately across all **6 official streams**.
 
