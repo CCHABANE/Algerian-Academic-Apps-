@@ -26,7 +26,7 @@ Security Note & Why GitHub?
  How to Run ?(Recommended: Android Studio)
 
 • 1. Clone the repo: git clone https://github.com/CCHABANE/Algerian-Academic-Apps.git
-• 2. Open in Android Studio: Launch Android Studio, click Open, **unzip file**,and select the desired project folder.
+• 2. Open in Android Studio: Launch Android Studio, **unzip file**, click Open, and select the desired project folder.
 • 3. Sync & Run: Wait for Gradle to sync, connect your Android device (or Emulator), and press Run (▶).
 • (Optional) Download the pre-built APK directly from the Releases tab.
 I made these in June 2026.
