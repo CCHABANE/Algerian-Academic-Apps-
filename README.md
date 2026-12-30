@@ -26,16 +26,13 @@ Built with **Material Design 3** components, the app eliminates the need for a "
   </tr>
   <tr>
     <td align="center">
-      <!-- ضع رابط صورة الشاشة الرئيسية هنا بدلاً من النص التالي -->
-      <img src="LINK_HOME_SCREEN" alt="Home Screen" width="220" />
+    <img width="1080" height="2400" alt="5884298276234793166" src="https://github.com/user-attachments/assets/b0eaa8e7-eba0-43da-b6ab-c2fe868b3875" />
     </td>
     <td align="center">
-      <!-- ضع رابط صورة اختيار الفصل هنا بدلاً من النص التالي -->
-      <img src="LINK_SEMESTERS" alt="Semester Selection" width="220" />
+    <img width="1080" height="2400" alt="5884298276234793167" src="https://github.com/user-attachments/assets/1deac3cb-c564-40ba-8096-f185ea540d51" />
     </td>
     <td align="center">
-      <!-- ضع رابط صورة شاشة الحساب هنا بدلاً من النص التالي -->
-      <img src="LINK_CALCULATOR" alt="GPA Calculation" width="220" />
+    <img width="1080" height="2400" alt="5884298276234793168" src="https://github.com/user-attachments/assets/57757458-1f40-4135-99bd-84b50801c25e" />
     </td>
   </tr>
 </table>
