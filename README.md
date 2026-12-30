@@ -16,7 +16,7 @@ Benefits for Students
 
 Motivation
 
-This project was inspired by a close friend who urgently needed a GPA calculator during exams and downloaded an APK from an unverified website—nearly falling victim to a cyberattack. Seeing students risk their privacy out of necessity motivated me to build a transparent, safe alternative.
+This project was inspired by a close friend who urgently needed a GPA calculator during exams and downloaded an APK from an unverified website nearly falling victim to a cyberattack. Seeing students risk their privacy out of necessity motivated me to build a transparent, safe alternative.
 
 Security Note & Why GitHub?
 
