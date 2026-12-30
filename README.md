@@ -9,7 +9,9 @@ An open-source repository featuring two dedicated Android apps built for Algeria
 Benefits for Students
 
 • Fast & Accurate: Automates official Algerian grading formulas, coefficients, and LMD compensation rules without manual errors.
+
 • Offline & Ad-Free: Works 100% offline with a clean interface free from trackers or pop-up ads.
+
 • Educational Reference: Demonstrates clean separation between calculation logic and Android UI for CS learners.
 
 Motivation
