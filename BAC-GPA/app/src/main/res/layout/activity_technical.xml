@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp"
+    tools:context=".TechnicalActivity">
+
+    <LinearLayout
+        android:id="@+id/summaryLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@android:drawable/editbox_background"
+            android:padding="6dp"
+            android:layout_margin="2dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="المجموع العام"
+                android:textSize="11sp"
+                android:textStyle="bold"/>
+            <TextView
+                android:id="@+id/tvTotalMarks"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0.00"
+                android:textSize="14sp"
+                android:textColor="#3700B0"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@android:drawable/editbox_background"
+            android:padding="6dp"
+            android:layout_margin="2dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="المعاملات"
+                android:textSize="11sp"
+                android:textStyle="bold"/>
+            <TextView
+                android:id="@+id/tvTotalCoefficients"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="14sp"
+                android:textColor="#3700B0"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@android:drawable/editbox_background"
+            android:padding="6dp"
+            android:layout_margin="2dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="المعدل العام"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FF0000"/>
+            <TextView
+                android:id="@+id/tvAverage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0.00"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FF0000"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintTop_toBottomOf="@id/summaryLayout"
+        app:layout_constraintBottom_toTopOf="@id/optionalLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="0"
+            android:paddingBottom="16dp">
+
+            <TableRow android:background="#E0E0E0" android:padding="6dp">
+                <TextView android:text="المادة" android:textStyle="bold" android:gravity="start" android:paddingStart="4dp"/>
+                <TextView android:text="العلامة" android:textStyle="bold" android:gravity="center" android:layout_width="70dp"/>
+                <TextView android:text="المعامل" android:textStyle="bold" android:gravity="center" android:layout_width="45dp"/>
+                <TextView android:text="المجموع" android:textStyle="bold" android:gravity="center" android:layout_width="70dp"/>
+            </TableRow>
+
+            <TableRow android:padding="2dp" android:gravity="center_vertical">
+                <TextView android:text="رياضيات" android:textSize="14sp" android:textColor="?android:attr/textColorPrimary" android:gravity="start|center_vertical" android:padding="4dp"/>
+                <EditText android:id="@+id/edtMath" android:layout_width="70dp" android:layout_height="wrap_content" android:hint="00/20" android:gravity="center" android:inputType="numberDecimal" android:background="@android:drawable/editbox_background"/>
+                <TextView android:layout_width="45dp" android:layout_height="wrap_content" android:text="6" android:textSize="14sp" android:gravity="center"/>
+                <TextView android:id="@+id/tvResultMath" android:layout_width="70dp" android:layout_height="wrap_content" android:text="0.00" android:textSize="14sp" android:gravity="center"/>
+            </TableRow>
+
+            <TableRow android:padding="2dp" android:gravity="center_vertical">
+                <TextView android:text="علوم فيزيائية" android:textSize="14sp" android:textColor="?android:attr/textColorPrimary" android:gravity="start|center_vertical" android:padding="4dp"/>
+                <EditText android:id="@+id/edtPhysics" android:layout_width="70dp" android:layout_height="wrap_content" android:hint="00/20" android:gravity="center" android:inputType="numberDecimal" android:background="@android:drawable/editbox_background"/>
+                <TextView android:layout_width="45dp" android:layout_height="wrap_content" android:text="5" android:textSize="14sp" android:gravity="center"/>
+                <TextView android:id="@+id/tvResultPhysics" android:layout_width="70dp" android:layout_height="wrap_content" android:text="0.00" android:textSize="14sp" android:gravity="center"/>
+            </TableRow>
+
+            <TableRow android:padding="2dp" android:gravity="center_vertical">
+                <TextView android:text="تكنولوجيا" android:textSize="14sp" android:textColor="?android:attr/textColorPrimary" android:gravity="start|center_vertical" android:padding="4dp"/>
+                <EditText android:id="@+id/edtTech" android:layout_width="70dp" android:layout_height="wrap_content" android:hint="00/20" android:gravity="center" android:inputType="numberDecimal" android:background="@android:drawable/editbox_background"/>
+                <TextView android:layout_width="45dp" android:layout_height="wrap_content" android:text="7" android:textSize="14sp" android:gravity="center"/>
+                <TextView android:id="@+id/tvResultTech" android:layout_width="70dp" android:layout_height="wrap_content" android:text="0.00" android:textSize="14sp" android:gravity="center"/>
+            </TableRow>
+
+            <TableRow android:padding="2dp" android:gravity="center_vertical">
+                <TextView android:text="لغة عربية" android:textSize="14sp" android:textColor="?android:attr/textColorPrimary" android:gravity="start|center_vertical" android:padding="4dp"/>
+                <EditText android:id="@+id/edtArabic" android:layout_width="70dp" android:layout_height="wrap_content" android:hint="00/20" android:gravity="center" android:inputType="numberDecimal" android:background="@android:drawable/editbox_background"/>
+                <TextView android:layout_width="45dp" android:layout_height="wrap_content" android:text="3" android:textSize="14sp" android:gravity="center"/>
+                <TextView android:id="@+id/tvResultArabic" android:layout_width="70dp" android:layout_height="wrap_content" android:text="0.00" android:textSize="14sp" android:gravity="center"/>
+            </TableRow>
+
+            <TableRow android:padding="2dp" android:gravity="center_vertical">
+                <TextView android:text="لغة فرنسية" android:textSize="14sp" android:textColor="?android:attr/textColorPrimary" android:gravity="start|center_vertical" android:padding="4dp"/>
+                <EditText android:id="@+id/edtFrench" android:layout_width="70dp" android:layout_height="wrap_content" android:hint="00/20" android:gravity="center" android:inputType="numberDecimal" android:background="@android:drawable/editbox_background"/>
+                <TextView android:layout_width="45dp" android:layout_height="wrap_content" android:text="2" android:textSize="14sp" android:gravity="center"/>
+                <TextView android:id="@+id/tvResultFrench" android:layout_width="70dp" android:layout_height="wrap_content" android:text="0.00" android:textSize="14sp" android:gravity="center"/>
+            </TableRow>
+
+            <TableRow android:padding="2dp" android:gravity="center_vertical">
+                <TextView android:text="لغة إنجليزية" android:textSize="14sp" android:textColor="?android:attr/textColorPrimary" android:gravity="start|center_vertical" android:padding="4dp"/>
+                <EditText android:id="@+id/edtEnglish" android:layout_width="70dp" android:layout_height="wrap_content" android:hint="00/20" android:gravity="center" android:inputType="numberDecimal" android:background="@android:drawable/editbox_background"/>
+                <TextView android:layout_width="45dp" android:layout_height="wrap_content" android:text="2" android:textSize="14sp" android:gravity="center"/>
+                <TextView android:id="@+id/tvResultEnglish" android:layout_width="70dp" android:layout_height="wrap_content" android:text="0.00" android:textSize="14sp" android:gravity="center"/>
+            </TableRow>
+
+            <TableRow android:padding="2dp" android:gravity="center_vertical">
+                <TextView android:text="فلسفة" android:textSize="14sp" android:textColor="?android:attr/textColorPrimary" android:gravity="start|center_vertical" android:padding="4dp"/>
+                <EditText android:id="@+id/edtPhilosophy" android:layout_width="70dp" android:layout_height="wrap_content" android:hint="00/20" android:gravity="center" android:inputType="numberDecimal" android:background="@android:drawable/editbox_background"/>
+                <TextView android:layout_width="45dp" android:layout_height="wrap_content" android:text="2" android:textSize="14sp" android:gravity="center"/>
+                <TextView android:id="@+id/tvResultPhilosophy" android:layout_width="70dp" android:layout_height="wrap_content" android:text="0.00" android:textSize="14sp" android:gravity="center"/>
+            </TableRow>
+
+            <TableRow android:padding="2dp" android:gravity="center_vertical">
+                <TextView android:text="تاريخ وجغرافيا" android:textSize="14sp" android:textColor="?android:attr/textColorPrimary" android:gravity="start|center_vertical" android:padding="4dp"/>
+                <EditText android:id="@+id/edtHistory" android:layout_width="70dp" android:layout_height="wrap_content" android:hint="00/20" android:gravity="center" android:inputType="numberDecimal" android:background="@android:drawable/editbox_background"/>
+                <TextView android:layout_width="45dp" android:layout_height="wrap_content" android:text="2" android:textSize="14sp" android:gravity="center"/>
+                <TextView android:id="@+id/tvResultHistory" android:layout_width="70dp" android:layout_height="wrap_content" android:text="0.00" android:textSize="14sp" android:gravity="center"/>
+            </TableRow>
+
+            <TableRow android:padding="2dp" android:gravity="center_vertical">
+                <TextView android:text="علوم إسلامية" android:textSize="14sp" android:textColor="?android:attr/textColorPrimary" android:gravity="start|center_vertical" android:padding="4dp"/>
+                <EditText android:id="@+id/edtIslamic" android:layout_width="70dp" android:layout_height="wrap_content" android:hint="00/20" android:gravity="center" android:inputType="numberDecimal" android:background="@android:drawable/editbox_background"/>
+                <TextView android:layout_width="45dp" android:layout_height="wrap_content" android:text="2" android:textSize="14sp" android:gravity="center"/>
+                <TextView android:id="@+id/tvResultIslamic" android:layout_width="70dp" android:layout_height="wrap_content" android:text="0.00" android:textSize="14sp" android:gravity="center"/>
+            </TableRow>
+
+            <TableRow android:id="@+id/rowSport" android:padding="2dp" android:gravity="center_vertical" android:visibility="gone">
+                <TextView android:text="تربية بدنية" android:textSize="14sp" android:textColor="?android:attr/textColorPrimary" android:gravity="start|center_vertical" android:padding="4dp"/>
+                <EditText android:id="@+id/edtSport" android:layout_width="70dp" android:layout_height="wrap_content" android:hint="00/20" android:gravity="center" android:inputType="numberDecimal" android:background="@android:drawable/editbox_background"/>
+                <TextView android:layout_width="45dp" android:layout_height="wrap_content" android:text="1" android:textSize="14sp" android:gravity="center"/>
+                <TextView android:id="@+id/tvResultSport" android:layout_width="70dp" android:layout_height="wrap_content" android:text="0.00" android:textSize="14sp" android:gravity="center"/>
+            </TableRow>
+
+            <TableRow android:id="@+id/rowAmazigh" android:padding="2dp" android:gravity="center_vertical" android:visibility="gone">
+                <TextView android:text="لغة أمازيغية" android:textSize="14sp" android:textColor="?android:attr/textColorPrimary" android:gravity="start|center_vertical" android:padding="4dp"/>
+                <EditText android:id="@+id/edtAmazigh" android:layout_width="70dp" android:layout_height="wrap_content" android:hint="00/20" android:gravity="center" android:inputType="numberDecimal" android:background="@android:drawable/editbox_background"/>
+                <TextView android:layout_width="45dp" android:layout_height="wrap_content" android:text="2" android:textSize="14sp" android:gravity="center"/>
+                <TextView android:id="@+id/tvResultAmazigh" android:layout_width="70dp" android:layout_height="wrap_content" android:text="0.00" android:textSize="14sp" android:gravity="center"/>
+            </TableRow>
+
+        </TableLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/optionalLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <CheckBox
+            android:id="@+id/chkSport"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="تربية بدنية"
+            android:layout_marginEnd="16dp"/>
+
+        <CheckBox
+            android:id="@+id/chkAmazigh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="لغة أمازيغية"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
