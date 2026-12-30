@@ -37,7 +37,7 @@ Built with **Material Design 3** components, the app eliminates the need for a "
   </tr>
 </table>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Language:** Java
 - **UI & Layout:** XML, Material Components (`MaterialCardView`, `BottomSheetDialog`, `ConstraintLayout`)
