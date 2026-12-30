@@ -1,4 +1,4 @@
-# 🎓 University GPA Calculator (CS / LMD Edition)
+#  University GPA Calculator (CS / LMD Edition)
 
 A clean, lightweight Android application designed for **Computer Science (LMD)** students to calculate their semester GPA and earned credits quickly and accurately across **L1, L2, L3, M1, and M2**.
 
@@ -49,7 +49,7 @@ Built with **Material Design 3** components, the app eliminates the need for a "
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. **Open the project in Android Studio:**
    Select the **`CS-GPA`** folder and wait for Gradle sync to finish.
@@ -58,6 +58,6 @@ Built with **Material Design 3** components, the app eliminates the need for a "
 
 ---
 
-## 📄 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
